@@ -16,12 +16,16 @@
      "translated": false,
      "others": [],
      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nicol%C3%A1s_Maduro_in_2023_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "imageCredit": "Ricardo Stuckert · CC BY 2.0 · Wikimedia Commons"
+     "imageCredit": "Ricardo Stuckert · CC BY 2.0 · Wikimedia Commons",
+     "body": [
+      "Il 3 gennaio oltre 150 aerei colpiscono il nord del Venezuela per coprire gli elicotteri diretti a Caracas: Nicolás Maduro e la moglie Cilia Flores vengono prelevati e portati negli Stati Uniti. Nell’operazione muoiono circa 80 persone.",
+      "Trump sostiene che ora siano gli Stati Uniti a controllare il Paese e rivendica l’accesso al suo petrolio. Il 5 gennaio, davanti a un tribunale di Manhattan, Maduro si dichiara innocente e prigioniero di guerra."
+     ]
     },
     {
      "date": "2026-01-01T12:00:00+00:00",
      "title": "Crans-Montana, la strage di Capodanno",
-     "summary": "L’incendio nel locale Le Constellation provoca 41 morti e 115 feriti.",
+     "summary": "Nella notte di Capodanno l’incendio nel bar Le Constellation, nel Canton Vallese, provoca 41 morti e 115 feriti, in gran parte giovani. Le candele pirotecniche avrebbero acceso il rivestimento del soffitto; i proprietari sono sotto indagine.",
      "source": "Rai News",
      "url": "https://www.rainews.it/maratona/2026/01/40-morti-e-100-feriti-in-svizzera-esplosione-in-una-stazione-sciistica-6856c044-31e5-4a09-96d9-3da2a9e55483.html",
      "lang": "it",
@@ -32,7 +36,7 @@
     {
      "date": "2026-01-09T12:00:00+00:00",
      "title": "Iran, repressione nel sangue delle proteste",
-     "summary": "La risposta di polizia ed esercito alle manifestazioni causa migliaia di morti e feriti.",
+     "summary": "Le proteste, nate a fine 2025 sullo sfondo della crisi economica, diventano la più grande rivolta dalla Rivoluzione islamica. Con internet bloccato, le forze di sicurezza sparano sui manifestanti: le vittime si contano a migliaia.",
      "source": "Il Post",
      "url": "https://www.ilpost.it/2026/01/16/iran-proteste-fermate-campagna-repressione/",
      "lang": "it",
@@ -51,7 +55,24 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "150+",
+      "label": "aerei impiegati in Venezuela"
+     },
+     {
+      "value": "~80",
+      "label": "morti nell’operazione"
+     },
+     {
+      "value": "41",
+      "label": "vittime a Crans-Montana"
+     }
+    ]
+   }
   },
   {
    "theme": "febbraio",
@@ -67,12 +88,15 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2026_Winter_Olympics_logo.svg/1280px-2026_Winter_Olympics_logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Fondazione Milano-Cortina 2026 (FMC26 (Milano-Cortina 2026)) · Public domain · Wikimedia Commons"
+     "imageCredit": "Fondazione Milano-Cortina 2026 (FMC26 (Milano-Cortina 2026)) · Public domain · Wikimedia Commons",
+     "body": [
+      "Per la prima volta i Giochi invernali hanno due città ospitanti. Si gareggia dal 6 al 22 febbraio anche a Bormio, Livigno, Predazzo, Tesero e Anterselva: è la terza Olimpiade invernale in Italia, dopo Cortina 1956 e Torino 2006."
+     ]
     },
     {
      "date": "2026-02-28T12:00:00+00:00",
      "title": "Attacco di Israele e Usa all’Iran",
-     "summary": "I raid uccidono molti alti funzionari, tra cui la Guida suprema Ali Khamenei. È l’inizio della guerra d’Iran.",
+     "summary": "Il 28 febbraio Stati Uniti e Israele colpiscono insieme obiettivi militari, civili, industriali e i vertici del regime. Muore la Guida suprema Ali Khamenei. Comincia la guerra d’Iran, detta anche terza guerra del Golfo.",
      "source": "Wikipedia",
      "url": "https://it.wikipedia.org/wiki/2026",
      "lang": "it",
@@ -83,7 +107,7 @@
     {
      "date": "2026-02-28T12:00:00+00:00",
      "title": "Sanremo, vince Sal Da Vinci",
-     "summary": "Con «Per sempre sì» si aggiudica la 76ª edizione del Festival.",
+     "summary": "Sal Da Vinci vince la 76ª edizione, condotta da Carlo Conti con Laura Pausini, con «Per sempre sì». Tra le Nuove proposte si impone Nicolò Filippucci. All’Eurovision di Vienna Da Vinci sarà poi quinto.",
      "source": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Sanremo_Music_Festival_2026",
      "lang": "it",
@@ -102,7 +126,24 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "30",
+      "label": "medaglie italiane"
+     },
+     {
+      "value": "10",
+      "label": "d’oro"
+     },
+     {
+      "value": "17",
+      "label": "giorni di gare"
+     }
+    ]
+   }
   },
   {
    "theme": "marzo",
@@ -117,7 +158,10 @@
      "lang": "it",
      "translated": false,
      "others": [],
-     "image": ""
+     "image": "",
+     "body": [
+      "Si vota il 22 e 23 marzo sulla riforma costituzionale Meloni-Nordio, approvata dal Parlamento nell’ottobre 2025 senza la maggioranza dei due terzi. È il quinto referendum costituzionale della Repubblica, senza quorum: prevale il No."
+     ]
     },
     {
      "date": "2026-03-02T12:00:00+00:00",
@@ -130,7 +174,22 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "Il referendum sulla giustizia",
+    "items": [
+     {
+      "label": "No",
+      "value": "53,2%",
+      "bar": 53.2
+     },
+     {
+      "label": "Sì",
+      "value": "46,8%",
+      "bar": 46.8
+     }
+    ]
+   }
   },
   {
    "theme": "aprile",
@@ -146,12 +205,16 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Artemis_II_patch.svg/1280px-Artemis_II_patch.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "National Aeronautics and Space Administration · Public domain · Wikimedia Commons"
+     "imageCredit": "National Aeronautics and Space Administration · Public domain · Wikimedia Commons",
+     "body": [
+      "Partiti il 1º aprile, Reid Wiseman, Victor Glover, Christina Koch e Jeremy Hansen sorvolano il lato nascosto della Luna e rientrano dopo circa nove giorni.",
+      "La capsula Orion, battezzata Integrity, raggiunge i 406.771 chilometri dalla Terra: nessun equipaggio era mai arrivato così lontano, nemmeno quello di Apollo 13 nel 1970."
+     ]
     },
     {
      "date": "2026-04-12T12:00:00+00:00",
      "title": "Ungheria, Magyar batte Orbán",
-     "summary": "Il partito di Péter Magyar vince largamente le elezioni parlamentari.",
+     "summary": "Con l’affluenza più alta dalla fine del comunismo, il partito di centrodestra Tisza di Péter Magyar travolge Viktor Orbán e conquista 141 seggi, dopo una campagna durissima.",
      "source": "Wikipedia",
      "url": "https://it.wikipedia.org/wiki/2026",
      "lang": "it",
@@ -162,7 +225,7 @@
     {
      "date": "2026-04-06T12:00:00+00:00",
      "title": "Hantavirus sulla nave Hondius",
-     "summary": "A bordo della nave olandese si diffonde un’epidemia, seguita con attenzione dall’Oms.",
+     "summary": "Sulla nave da crociera olandese MV Hondius, partita da Ushuaia, si diffonde il virus delle Ande, l’unico hantavirus noto che passa da persona a persona. Al 9 maggio l’Oms conta otto casi sospetti e tre decessi.",
      "source": "Il Post",
      "url": "https://www.ilpost.it/2026/05/07/hantavirus-virus-andes-hondius/",
      "lang": "it",
@@ -181,7 +244,24 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "406.771",
+      "label": "chilometri dalla Terra, record con equipaggio"
+     },
+     {
+      "value": "4",
+      "label": "astronauti"
+     },
+     {
+      "value": "~9",
+      "label": "giorni di missione"
+     }
+    ]
+   }
   },
   {
    "theme": "maggio",
@@ -197,7 +277,10 @@
      "translated": false,
      "others": [],
      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Leo_XIV_%2813_October_2025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "imageCredit": "Ricardo Stuckert · CC BY-SA 4.0 · Wikimedia Commons"
+     "imageCredit": "Ricardo Stuckert · CC BY-SA 4.0 · Wikimedia Commons",
+     "body": [
+      "Il documento è dedicato alla «custodia della persona umana nel tempo dell’intelligenza artificiale»: è la prima enciclica sul tema. La firma arriva a un anno dall’elezione e nel 135º anniversario della Rerum Novarum di Leone XIII."
+     ]
     },
     {
      "date": "2026-05-01T12:00:00+00:00",
@@ -224,7 +307,7 @@
     {
      "date": "2026-05-17T12:00:00+00:00",
      "title": "Ebola, è emergenza internazionale",
-     "summary": "L’Oms dichiara l’emergenza per l’epidemia tra Congo e Uganda.",
+     "summary": "I primi casi emergono il 14 maggio nella provincia di Ituri, nel nord-est del Congo. È la diciassettesima epidemia del Paese e arriva a cinque mesi dalla fine della precedente; il contagio raggiunge anche l’Uganda.",
      "source": "Wikipedia",
      "url": "https://it.wikipedia.org/wiki/2026",
      "lang": "it",
@@ -232,7 +315,20 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "135",
+      "label": "anni dalla Rerum Novarum"
+     },
+     {
+      "value": "1ª",
+      "label": "enciclica sull’intelligenza artificiale"
+     }
+    ]
+   }
   },
   {
    "theme": "giugno",
@@ -247,7 +343,10 @@
      "lang": "it",
      "translated": false,
      "others": [],
-     "image": ""
+     "image": "",
+     "body": [
+      "Le due scosse arrivano a 39 secondi l’una dall’altra, lungo un tratto di faglia di 210 chilometri. I danni maggiori sono sulla costa, con La Guaira tra le città più devastate. È la stessa area del terremoto di Caracas del 1812."
+     ]
     },
     {
      "date": "2026-06-17T12:00:00+00:00",
@@ -260,7 +359,22 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "Le due scosse (magnitudo)",
+    "items": [
+     {
+      "label": "Prima",
+      "value": "7,2",
+      "bar": 7.2
+     },
+     {
+      "label": "Seconda",
+      "value": "7,5",
+      "bar": 7.5
+     }
+    ]
+   }
   },
   {
    "theme": "luglio",
@@ -275,7 +389,10 @@
      "lang": "it",
      "translated": false,
      "others": [],
-     "image": ""
+     "image": "",
+     "body": [
+      "La finale si gioca il 19 luglio al MetLife Stadium, nel New Jersey, e si decide solo ai supplementari. Per la Spagna è il secondo titolo mondiale, dopo quello del 2010."
+     ]
     },
     {
      "date": "2026-07-08T12:00:00+00:00",
@@ -291,7 +408,7 @@
     {
      "date": "2026-07-28T12:00:00+00:00",
      "title": "Giappone, terremoto di magnitudo 6,8",
-     "summary": "Colpite le prefetture di Kumamoto, Fukuoka e Ōita: 34 morti.",
+     "summary": "Il 28 luglio una scossa di magnitudo 6,8, a circa 10 chilometri di profondità, colpisce la prefettura di Kumamoto. Il bilancio è di almeno 43 morti e 390 feriti.",
      "source": "Il Post",
      "url": "https://www.ilpost.it/2026/07/29/giappone-ricerche-soccorsi-persone-terremoto/",
      "lang": "it",
@@ -310,7 +427,24 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "48",
+      "label": "squadre, per la prima volta"
+     },
+     {
+      "value": "1-0",
+      "label": "Spagna-Argentina"
+     },
+     {
+      "value": "2",
+      "label": "titoli mondiali spagnoli"
+     }
+    ]
+   }
   },
   {
    "theme": "agosto",
@@ -319,18 +453,21 @@
     {
      "date": "2026-08-26T12:00:00+00:00",
      "title": "Himalaya, l’alluvione dal ghiacciaio",
-     "summary": "Il collasso di un ghiacciaio devasta un’area di 200 chilometri tra Cina e Nepal.",
+     "summary": "Il 26 agosto una valanga di roccia e ghiaccio dal massiccio del Lirung si trasforma in una colata che travolge il valico di Gyirong e decine di villaggi in Nepal.",
      "source": "Wikipedia",
      "url": "https://it.wikipedia.org/wiki/2026",
      "lang": "it",
      "translated": false,
      "others": [],
-     "image": ""
+     "image": "",
+     "body": [
+      "Il bilancio è pesantissimo: almeno 5.366 morti e 1.370 dispersi in Nepal, 43 morti e 519 dispersi in Tibet. La piena devasta 72 chilometri lungo il fiume Trishuli e trascina alcune vittime fino in India, a 250 chilometri di distanza."
+     ]
     },
     {
      "date": "2026-08-10T12:00:00+00:00",
      "title": "Colombia, terremoto nel Chocó",
-     "summary": "La scossa di magnitudo 7,4 causa alcune centinaia di vittime.",
+     "summary": "Il 10 agosto il sisma nel Chocó uccide almeno 358 persone e ne ferisce più di 4.600, con danni gravi a Cali, Pereira e Quibdó. Il governo dichiara l’emergenza nazionale.",
      "source": "Wikipedia",
      "url": "https://it.wikipedia.org/wiki/2026",
      "lang": "it",
@@ -341,7 +478,7 @@
     {
      "date": "2026-08-15T12:00:00+00:00",
      "title": "Indonesia, sisma a Flores",
-     "summary": "Magnitudo 7,7, decine di vittime.",
+     "summary": "Il 15 agosto una scossa di magnitudo 7,8 al largo dell’isola di Flores genera uno tsunami alto fino a 2,68 metri. Almeno 156 i morti, quasi 99.000 le case danneggiate.",
      "source": "Wikipedia",
      "url": "https://it.wikipedia.org/wiki/2026",
      "lang": "it",
@@ -360,7 +497,27 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "Vittime dei grandi disastri del mese",
+    "items": [
+     {
+      "label": "Nepal e Tibet",
+      "value": "5.409",
+      "bar": 5409
+     },
+     {
+      "label": "Colombia",
+      "value": "358+",
+      "bar": 358
+     },
+     {
+      "label": "Flores",
+      "value": "156+",
+      "bar": 156
+     }
+    ]
+   }
   },
   {
    "theme": "settembre",
@@ -376,12 +533,15 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Nuuk.svg/1280px-Flag_of_Nuuk.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "SaluteVII and Jack Ryan Morris · CC BY-SA 4.0 · Wikimedia Commons"
+     "imageCredit": "SaluteVII and Jack Ryan Morris · CC BY-SA 4.0 · Wikimedia Commons",
+     "body": [
+      "Le mire americane sull’isola risalgono all’Ottocento, con tentativi nel 1867, 1910, 1946 e più di recente dal 2019. Gli Stati Uniti vi mantengono già la base spaziale di Pituffik; Danimarca e Groenlandia ripetono che l’isola non è in vendita."
+     ]
     },
     {
      "date": "2026-09-03T12:00:00+00:00",
      "title": "Yemen, riprende la guerra civile",
-     "summary": "L’offensiva degli Houthi mette fine al cessate il fuoco; il 10 prendono Mokha e lo stretto di Bab el-Mandeb.",
+     "summary": "Il 3 settembre gli Houthi, appoggiati dall’Iran, attaccano le forze del governo riconosciuto e rompono il cessate il fuoco del 2022. Con la presa di Mokha controllano quasi tutta la costa occidentale e l’area di Bab el-Mandeb.",
      "source": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/2026",
      "lang": "it",
@@ -427,7 +587,10 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg/1280px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Ricardo Stuckert/PR · CC BY 2.0 · Wikimedia Commons"
+     "imageCredit": "Ricardo Stuckert/PR · CC BY 2.0 · Wikimedia Commons",
+     "body": [
+      "Dopo il primo turno del 4 ottobre, il 25 ottobre Lula ottiene il 51,79% e un quarto mandato non consecutivo. La campagna è segnata dal peso di Jair Bolsonaro, padre dello sfidante, dal sostegno di Trump e dall’uso di intelligenza artificiale e social."
+     ]
     },
     {
      "date": "2026-10-16T12:00:00+00:00",
@@ -451,7 +614,22 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "Ballottaggio in Brasile",
+    "items": [
+     {
+      "label": "Lula",
+      "value": "51,8%",
+      "bar": 51.79
+     },
+     {
+      "label": "Flávio Bolsonaro",
+      "value": "48,2%",
+      "bar": 48.21
+     }
+    ]
+   }
   },
   {
    "theme": "novembre",
@@ -467,7 +645,10 @@
      "translated": true,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"
+     "imageCredit": "Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons",
+     "body": [
+      "Il 3 novembre si rinnovano tutti i 435 seggi della Camera. I Democratici ne conquistano 260, con un guadagno netto di 45: è la maggioranza più larga per un partito dal 1990. Nel voto popolare nazionale il distacco è di 14,2 punti."
+     ]
     },
     {
      "date": "2026-11-29T12:00:00+00:00",
@@ -496,7 +677,10 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons",
+     "body": [
+      "Il recupero al volo riguarda lo stadio superiore, la parte che raggiunge l’orbita: un passaggio chiave verso un razzo interamente riutilizzabile. A dicembre, con il volo 16, SpaceX recupererà entrambi gli stadi."
+     ]
     },
     {
      "date": "2026-11-14T12:00:00+00:00",
@@ -510,7 +694,24 @@
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1280px-Meta_HQ_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "imageCredit": "InvadingInvader · CC BY-SA 4.0 · Wikimedia Commons"
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "260",
+      "label": "seggi ai Democratici su 435"
+     },
+     {
+      "value": "+45",
+      "label": "guadagno netto"
+     },
+     {
+      "value": "14,2",
+      "label": "punti di distacco nel voto popolare"
+     }
+    ]
+   }
   },
   {
    "theme": "dicembre",
@@ -526,7 +727,11 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "RenaatPeeters · CC BY-SA 4.0 · Wikimedia Commons"
+     "imageCredit": "RenaatPeeters · CC BY-SA 4.0 · Wikimedia Commons",
+     "body": [
+      "L’attacco del 28 dicembre arriva dopo mesi di blocco delle forniture di carburante, iniziato a gennaio con lo stop al petrolio venezuelano.",
+      "L’isola aveva già subito blackout diffusi e penuria di cibo e medicine; a maggio il governo aveva annunciato di aver finito petrolio e gasolio, e l’Onu aveva segnalato la crisi umanitaria."
+     ]
     },
     {
      "date": "2026-12-16T12:00:00+00:00",
@@ -538,7 +743,10 @@
      "translated": true,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "EmDee · CC BY-SA 4.0 · Wikimedia Commons"
+     "imageCredit": "EmDee · CC BY-SA 4.0 · Wikimedia Commons",
+     "body": [
+      "I negoziati, durati quasi vent’anni, si erano chiusi il 27 gennaio con un vertice a Nuova Delhi: i leader lo avevano definito «la madre di tutti gli accordi». La firma arriva il 16 dicembre; per entrare in vigore servono le approvazioni di Ue e India."
+     ]
     },
     {
      "date": "2026-12-22T12:00:00+00:00",
@@ -550,12 +758,15 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons",
+     "body": [
+      "Il volo parte il 21 dicembre da Starbase. Il primo stadio viene ripreso dalla torre di lancio circa sei minuti e mezzo dopo; la navicella il giorno seguente, dopo 22 ore e mezza. È il primo recupero completo di un sistema di lancio orbitale."
+     ]
     },
     {
      "date": "2026-12-29T12:00:00+00:00",
      "title": "Manovra, via libera definitivo dal Senato",
-     "summary": "(Adnkronos) - Prima dell'approvazione del provvedimento, l'aula di palazzo Madama aveva dato l'ok alla fiducia sull'articolo 1 della legge di Bilancio con 112 voti favorevoli, 66 no e nessun astenuto",
+     "summary": "Il Senato approva in via definitiva la legge di Bilancio. Sull’articolo 1 la fiducia era passata con 112 voti favorevoli, 66 contrari e nessun astenuto.",
      "source": "Adnkronos",
      "url": "https://www.adnkronos.com/politica/manovra-oggi-via-libera-definitivo_6ZhVliRH8Dgq8uH15I3qhq",
      "lang": "it",
@@ -563,7 +774,24 @@
      "others": [],
      "image": "https://www.adnkronos.com/resources/02ac-226c16a2388f-e1d9df548945-1000/format/medium/senato_aula8_fg_ipa.jpeg"
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "6,5 min",
+      "label": "dal lancio al recupero del primo stadio"
+     },
+     {
+      "value": "22,5 h",
+      "label": "dal lancio al recupero della navicella"
+     },
+     {
+      "value": "16",
+      "label": "voli di Starship"
+     }
+    ]
+   }
   }
  ],
  "coverTheme": "aprile"

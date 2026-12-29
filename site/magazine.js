@@ -25,6 +25,19 @@ function credits(s) {
     s.translated ? " · " : null, s.translated ? link(translated(s.url), "Traduci in italiano ↗") : null);
 }
 
+// Riquadro "in numeri": grandi cifre oppure barre (stampabile, senza immagini)
+function figures(info) {
+  if (!info || !info.items?.length) return null;
+  const max = Math.max(...info.items.map((i) => i.bar || 0));
+  const body = max
+    ? info.items.map((i) => el("div", { className: "row" }, el("span", { textContent: i.label }),
+      el("div", {}, el("div", { className: "bar", style: `width:${Math.max(2, 100 * i.bar / max)}%` })),
+      el("b", { textContent: i.value })))
+    : [el("div", { className: "numbers" }, ...info.items.map((i) =>
+      el("div", {}, el("b", { textContent: i.value }), el("span", { textContent: i.label }))))];
+  return el("div", { className: "figures" }, el("h4", { textContent: info.title || "In numeri" }), ...body);
+}
+
 function render(issue) {
   const issueName = issue.annual ? monthName(issue.month) : `n. ${issue.number} · ${monthName(issue.month)}`;
   const pages = [];
@@ -56,6 +69,12 @@ function render(issue) {
     el("span", { className: "num", textContent: String(number).padStart(2, "0") }),
     el("span", { className: "what" }, el("b", { textContent: label }), title)));
 
+  if (issue.stats) {
+    entry(page("chapter", "In numeri", el("p", { className: "kicker", textContent: "Il mese in numeri" }),
+      el("h2", { textContent: "Di cosa abbiamo letto" }), figures(issue.stats.themes), figures(issue.stats.sources)),
+    "In numeri", "Di cosa abbiamo letto");
+  }
+
   for (const e of issue.editorials) {
     entry(page("editorial", "Le nostre firme",
       image(e.photo, "hero"), el("h2", { textContent: e.title }),
@@ -71,13 +90,15 @@ function render(issue) {
       lead.image && lead.imageCredit ? el("p", { className: "credits", textContent: "Immagine: " + lead.imageCredit }) : null,
       el("h2", { textContent: lead.title }),
       lead.summary ? el("p", { className: "standfirst", textContent: lead.summary }) : null,
+      ...(lead.body || []).map((p) => el("p", { className: "body", textContent: p })),
       credits(lead),
       lead.others.length ? el("p", { className: "credits" }, "Ne parlano anche: ",
         ...lead.others.flatMap((o, i) => [i ? ", " : null, link(o.url, o.source)])) : null,
       el("div", { className: "briefs" }, ...rest.map((s) => el("article", {},
         el("h3", { textContent: s.title }),
         s.summary ? el("p", { textContent: s.summary }) : null,
-        credits(s))))), name, lead.title);
+        credits(s)))),
+      figures(t.figures)), name, lead.title);
   }
 
   if (issue.videos.length) {

@@ -55,7 +55,7 @@ button { cursor: pointer; border: 1px solid var(--line); background: var(--card)
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
 .card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; cursor: pointer; text-align: left; transition: transform .15s, box-shadow .15s; }
 .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgb(0 0 0 / .12); }
-.card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: var(--line); display: block; }
+.card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: 50% 20%; background: var(--line); display: block; }
 .card .body { padding: 14px 16px 16px; }
 .card h2 { font: 700 20px/1.25 var(--serif); margin: 6px 0 8px; }
 .card h2 button { all: unset; cursor: pointer; }
@@ -90,7 +90,7 @@ dialog::backdrop { background: rgb(0 0 0 / .6); }
 dialog .inner { padding: 20px 24px 26px; }
 dialog h2 { font: 700 28px/1.2 var(--serif); margin: 8px 0 12px; }
 dialog h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; margin: 24px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
-dialog img, dialog iframe { width: 100%; aspect-ratio: 16/9; object-fit: cover; border: 0; border-radius: 8px; display: block; }
+dialog img, dialog iframe { width: 100%; aspect-ratio: 16/9; object-fit: contain; border: 0; border-radius: 8px; display: block; }
 dialog ul { list-style: none; padding: 0; margin: 0; }
 dialog li { margin-bottom: 10px; }
 .close { float: right; }

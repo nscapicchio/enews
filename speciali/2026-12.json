@@ -7,7 +7,7 @@
     {
      "date": "2026-12-29T12:00:00+00:00",
      "title": "Manovra, via libera definitivo dal Senato",
-     "summary": "(Adnkronos) - Prima dell'approvazione del provvedimento, l'aula di palazzo Madama aveva dato l'ok alla fiducia sull'articolo 1 della legge di Bilancio con 112 voti favorevoli, 66 no e nessun astenuto",
+     "summary": "Il Senato approva in via definitiva la legge di Bilancio. Sull’articolo 1 la fiducia era passata con 112 voti favorevoli, 66 contrari e nessun astenuto.",
      "source": "Adnkronos",
      "url": "https://www.adnkronos.com/politica/manovra-oggi-via-libera-definitivo_6ZhVliRH8Dgq8uH15I3qhq",
      "lang": "it",
@@ -30,7 +30,10 @@
      "translated": true,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "EmDee · CC BY-SA 4.0 · Wikimedia Commons"
+     "imageCredit": "EmDee · CC BY-SA 4.0 · Wikimedia Commons",
+     "body": [
+      "I negoziati, durati quasi vent’anni, si erano chiusi il 27 gennaio con un vertice a Nuova Delhi: i leader lo avevano definito «la madre di tutti gli accordi». La firma arriva il 16 dicembre; per entrare in vigore servono le approvazioni di Ue e India."
+     ]
     },
     {
      "date": "2026-12-01T12:00:00+00:00",
@@ -80,7 +83,11 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "RenaatPeeters · CC BY-SA 4.0 · Wikimedia Commons"
+     "imageCredit": "RenaatPeeters · CC BY-SA 4.0 · Wikimedia Commons",
+     "body": [
+      "L’attacco del 28 dicembre arriva dopo mesi di blocco delle forniture di carburante, iniziato a gennaio con lo stop al petrolio venezuelano.",
+      "L’isola aveva già subito blackout diffusi e penuria di cibo e medicine; a maggio il governo aveva annunciato di aver finito petrolio e gasolio, e l’Onu aveva segnalato la crisi umanitaria."
+     ]
     },
     {
      "date": "2026-12-10T12:00:00+00:00",
@@ -179,7 +186,10 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons",
+     "body": [
+      "Il volo parte il 21 dicembre da Starbase. Il primo stadio viene ripreso dalla torre di lancio circa sei minuti e mezzo dopo; la navicella il giorno seguente, dopo 22 ore e mezza. È il primo recupero completo di un sistema di lancio orbitale."
+     ]
     },
     {
      "date": "2026-12-11T12:00:00+00:00",
@@ -214,7 +224,24 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "6,5 min",
+      "label": "dal lancio al recupero del primo stadio"
+     },
+     {
+      "value": "22,5 h",
+      "label": "dal lancio al recupero della navicella"
+     },
+     {
+      "value": "16",
+      "label": "voli di Starship"
+     }
+    ]
+   }
   },
   {
    "theme": "cultura",
@@ -263,7 +290,20 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "8",
+      "label": "premi a GTA VI"
+     },
+     {
+      "value": "117",
+      "label": "anni di Ethel Caterham"
+     }
+    ]
+   }
   },
   {
    "theme": "sport",

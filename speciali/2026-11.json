@@ -146,7 +146,10 @@
      "translated": true,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"
+     "imageCredit": "Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons",
+     "body": [
+      "Il 3 novembre si rinnovano tutti i 435 seggi della Camera. I Democratici ne conquistano 260, con un guadagno netto di 45: è la maggioranza più larga per un partito dal 1990. Nel voto popolare nazionale il distacco è di 14,2 punti."
+     ]
     },
     {
      "date": "2026-11-19T12:00:00+00:00",
@@ -192,7 +195,24 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "260",
+      "label": "seggi ai Democratici su 435"
+     },
+     {
+      "value": "+45",
+      "label": "guadagno netto"
+     },
+     {
+      "value": "14,2",
+      "label": "punti di distacco nel voto popolare"
+     }
+    ]
+   }
   },
   {
    "theme": "economia",
@@ -234,15 +254,35 @@
     {
      "date": "2026-11-19T12:00:00+00:00",
      "title": "GTA VI, il più grande lancio dell’intrattenimento",
-     "summary": "Il videogioco supera i 2,3 miliardi di dollari di vendite al debutto, oltre 600 milioni più del precedente primato.",
+     "summary": "Il videogioco di Rockstar, uscito il 19 novembre, firma il più grande lancio nella storia dell’intrattenimento, con vendite miliardarie già al debutto.",
      "source": "The Guardian",
      "url": "https://www.theguardian.com/games/2026/nov/21/a-new-record-for-entertainment-grand-theft-auto-vi-sales-hit-38bn-on-first-day-of-release-developer-says",
      "lang": "en",
      "translated": true,
      "others": [],
-     "image": ""
+     "image": "",
+     "body": [
+      "Ambientato nello Stato immaginario di Leonida, ispirato alla Florida, segue la coppia criminale formata da Jason e Lucia. Ai Game Awards vince otto premi sulle nove candidature, compreso quello di gioco dell’anno."
+     ]
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "24 TWh",
+      "label": "riserva strategica tedesca di gas"
+     },
+     {
+      "value": "4,85%",
+      "label": "tasso in Australia"
+     },
+     {
+      "value": "98,5%",
+      "label": "dazi Ue azzerati o ridotti con l’Indonesia"
+     }
+    ]
+   }
   },
   {
    "theme": "scienza",
@@ -257,12 +297,15 @@
      "translated": false,
      "others": [],
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons",
+     "body": [
+      "Il recupero al volo riguarda lo stadio superiore, la parte che raggiunge l’orbita: un passaggio chiave verso un razzo interamente riutilizzabile. A dicembre, con il volo 16, SpaceX recupererà entrambi gli stadi."
+     ]
     },
     {
      "date": "2026-11-18T12:00:00+00:00",
      "title": "Voyager 1 a un giorno luce dalla Terra",
-     "summary": "La sonda lanciata nel 1977 è l’oggetto costruito dall’uomo arrivato più lontano: un segnale radio impiega 24 ore a raggiungerla.",
+     "summary": "Il 18 novembre la sonda lanciata nel 1977 diventa il primo oggetto umano a un giorno luce dalla Terra, circa 25.900 miliardi di chilometri: un segnale radio impiega 24 ore a raggiungerla.",
      "source": "Wikipedia",
      "url": "https://it.wikipedia.org/wiki/2026",
      "lang": "it",
@@ -284,7 +327,7 @@
     {
      "date": "2026-11-21T12:00:00+00:00",
      "title": "BepiColombo entra in orbita intorno a Mercurio",
-     "summary": "L’Agenzia spaziale europea annuncia l’inserimento in orbita della sonda.",
+     "summary": "La missione europea e giapponese, lanciata nel 2018 dalla Guyana francese, entra in orbita intorno a Mercurio: è la base del programma dell’Agenzia spaziale europea per esplorare il pianeta.",
      "source": "AP",
      "url": "https://apnews.com/article/mercury-bepicolombo-space-planet-esa-0c80bbf2039ed4f6ee4a34426b3594a0",
      "lang": "en",
@@ -303,7 +346,24 @@
      "others": [],
      "image": ""
     }
-   ]
+   ],
+   "figures": {
+    "title": "In numeri",
+    "items": [
+     {
+      "value": "1",
+      "label": "giorno luce: la distanza di Voyager 1"
+     },
+     {
+      "value": "2 °C",
+      "label": "soglia mensile superata"
+     },
+     {
+      "value": "$40",
+      "label": "costo annuo del generico anti-Hiv"
+     }
+    ]
+   }
   },
   {
    "theme": "cultura",
@@ -318,7 +378,10 @@
      "translated": true,
      "others": [],
      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/M._John_Harrison_-_Virtual_Futures_Salon_-_1h25m15s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "imageCredit": "Virtual Futures · CC BY 3.0 · Wikimedia Commons"
+     "imageCredit": "Virtual Futures · CC BY 3.0 · Wikimedia Commons",
+     "body": [
+      "La premiazione è del 9 novembre a Londra. A 81 anni Harrison è il vincitore più anziano del premio e il primo autore di fantascienza a ottenerlo. Con 198 pagine, il suo romanzo era il più breve della cinquina finale."
+     ]
     },
     {
      "date": "2026-11-03T12:00:00+00:00",
@@ -334,7 +397,7 @@
     {
      "date": "2026-11-14T12:00:00+00:00",
      "title": "Primo Eurovision Asia, vincono le Filippine",
-     "summary": "A Bangkok si impone «Sobra-Sobra» di Carmelle.",
+     "summary": "La prima edizione, ospitata il 14 novembre a Bangkok con undici Paesi in gara, va alle Filippine: «Sobra-Sobra», cantata da Carmelle, vince sia il voto delle giurie sia quello online.",
      "source": "AP",
      "url": "https://apnews.com/article/thailand-eurovision-asia-2026-carmelle-winner-099ca558c4638949e637d3a8f8061d6d",
      "lang": "en",

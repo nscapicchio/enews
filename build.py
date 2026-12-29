@@ -140,6 +140,12 @@ def clean(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def tidy(summary):
+    """Toglie le firme che alcune agenzie accodano o antepongono al sommario."""
+    summary = re.sub(r"\s*(Questo articolo|L.articolo) .{0,250}proviene da .*$", "", summary)
+    return re.sub(r"^\(Adnkronos\)\s*-\s*", "", summary).strip()
+
+
 def shorten(text, limit):
     if len(text) <= limit:
         return text
@@ -377,7 +383,7 @@ def build():
                 "lang": lang,
                 "section": section_for(it, default, lang),
                 "title": it["title"].strip("+ "),
-                "summary": shorten(desc, 600),
+                "summary": shorten(tidy(desc), 900),
                 "url": it["link"],
                 "image": it["image"],
                 "date": min(date, now).isoformat(timespec="seconds"),

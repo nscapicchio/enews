@@ -5,6 +5,7 @@ e il numero del mese viene ricomposto in site/magazine/AAAA-MM.json.
 """
 import json
 import re
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -69,7 +70,7 @@ def editorials(month):
 
 def pick_stories(articles):
     """Le notizie più riprese del mese, per tema, senza doppioni sullo stesso fatto."""
-    from build import keywords, similar
+    from build import keywords, shorten, similar, tidy
 
     clusters = []
     for art in sorted(articles, key=lambda a: a["date"]):
@@ -99,10 +100,25 @@ def pick_stories(articles):
         picked.append(cluster["words"])
         others = {a["source"]: a["url"] for a in cluster["items"] if a["source"] != lead["source"]}
         themes[theme].append({**lead, "title": LIVE.sub("", lead["title"]), "others": [{"source": s, "url": u} for s, u in sorted(others.items())][:6]})
-    # In apertura di ogni tema va una notizia con foto
+    # In apertura di ogni tema va una notizia con foto; le altre hanno sommari più brevi, per stare in pagina
     for stories in themes.values():
         stories.sort(key=lambda s: not s.get("image"))
+        for i, story in enumerate(stories):
+            story["summary"] = shorten(tidy(story.get("summary", "")), 340 if i else 700)
     return [{"theme": t, "stories": s} for t, s in themes.items() if s]
+
+
+def stats(items):
+    """Conteggi per il grafico del mese; niente grafico se l'archivio è troppo piccolo."""
+    if len(items) < 100:
+        return None
+
+    def bars(title, values, names):
+        return {"title": title, "items": [{"label": names(k), "value": str(n), "bar": n} for k, n in values]}
+
+    themes = Counter(a["section"] for a in items if a["section"] in THEMES).most_common()
+    return {"themes": bars("Notizie raccolte per tema", themes, lambda t: "Scienza e tech" if t == "scienza" else t.capitalize()),
+            "sources": bars("Le testate più presenti", Counter(a["source"] for a in items).most_common(8), str)}
 
 
 def merge(auto, curated):
@@ -118,7 +134,8 @@ def merge(auto, curated):
             if len(stories) < PER_THEME and not any(len(words & other) >= 2 for other in seen):
                 stories.append(story)
                 seen.append(words)
-    return [{"theme": t, "stories": by_theme[t]} for t in THEMES if by_theme.get(t)]
+    boxes = {t["theme"]: t.get("figures") for t in curated}
+    return [{"theme": t, "stories": by_theme[t], "figures": boxes.get(t)} for t in THEMES if by_theme.get(t)]
 
 
 def annual_from_months(year):
@@ -151,6 +168,7 @@ def update(articles, videos):
             continue
         dates = [a["date"] for a in items] + [s["date"] for t in themes for s in t["stories"]]
         write_json(target, {
+            "stats": stats(items),
             "month": month, "number": number, "from": min(dates), "to": max(dates), "total": len(items),
             "note": curated.get("note", "") if curated else "",
             "editorials": editorials(month),
