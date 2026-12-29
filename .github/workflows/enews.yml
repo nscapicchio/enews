@@ -38,6 +38,20 @@ jobs:
           git add -Af archivio .cache
           git commit -qm "Dati aggiornati"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" dati
+      # PDF già impaginati: la stampa dal browser cambia con margini e formato (pagine bianche)
+      - name: PDF del magazine
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-roboto fonts-sil-charis >/dev/null
+          python3 -m http.server 8799 --bind 127.0.0.1 -d site >/dev/null 2>&1 &
+          server=$!
+          for file in site/magazine/*.json; do
+            issue=$(basename "$file" .json)
+            [ "$issue" = index ] && continue
+            timeout 120 google-chrome --headless --disable-gpu --no-pdf-header-footer --virtual-time-budget=25000 \
+              --print-to-pdf="site/magazine/eNews-$issue.pdf" "http://127.0.0.1:8799/magazine.html?mese=$issue"
+          done
+          kill $server
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

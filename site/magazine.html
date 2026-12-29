@@ -12,7 +12,8 @@
 <nav class="tools">
   <a href="./">← Notizie</a>
   <select id="month" aria-label="Scegli il numero"></select>
-  <button type="button" onclick="print()">Stampa o salva PDF</button>
+  <a id="pdf" hidden>Scarica il PDF</a>
+  <button type="button" id="print" onclick="print()">Stampa o salva PDF</button>
 </nav>
 <main id="mag"><p class="wait">Impagino il numero…</p></main>
 <script src="magazine.js"></script>

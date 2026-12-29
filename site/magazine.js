@@ -134,6 +134,12 @@ async function start() {
     $("#month").value = month;
     $("#month").onchange = (e) => { location.search = "?mese=" + e.target.value; };
     render(await getJson(`magazine/${month}.json`));
+    // Se il PDF già impaginato c'è, si scarica quello invece di stampare dal browser
+    const file = `magazine/eNews-${month}.pdf`;
+    if ((await fetch(file, { method: "HEAD", cache: "no-store" })).ok) {
+      Object.assign($("#pdf"), { href: file, download: file.split("/")[1], hidden: false });
+      $("#print").hidden = true;
+    }
   } catch {
     $("#mag").replaceChildren(el("p", { className: "wait", textContent: "Il magazine non è ancora disponibile." }));
   }

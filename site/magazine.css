@@ -1,7 +1,7 @@
 :root {
   --paper: #efedea; --ink: #17191c; --muted: #5f636b; --red: #dd001c; --line: #c9c4ba;
   --cond: "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
-  --serif: "Iowan Old Style", Charter, Georgia, serif;
+  --serif: "Iowan Old Style", Charter, "Charis SIL", Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -11,7 +11,9 @@ a { color: inherit; }
 .tools { position: sticky; top: 0; z-index: 5; display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; padding: 10px; background: #17191c; color: #fff; }
 .tools a { text-decoration: none; }
 .tools select, .tools button { font: inherit; border: 0; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
-.tools button { background: var(--red); color: #fff; font-weight: 600; }
+.tools button, #pdf { background: var(--red); color: #fff; font-weight: 600; }
+#pdf { border-radius: 999px; padding: 6px 14px; }
+.tools [hidden] { display: none; }
 .wait { color: #fff; text-align: center; }
 
 .page { position: relative; width: min(794px, 100% - 16px); min-height: 1123px; margin: 18px auto; padding: 40px 48px 70px; background: var(--paper); box-shadow: 0 6px 30px rgb(0 0 0 / .4); overflow: hidden; }
