@@ -1,0 +1,296 @@
+{
+ "note": "Fino al 25 dicembre: testi di redazione dalle cronologie di Wikipedia, con link alle testate. Dal 26: notizie raccolte da eNews.",
+ "themes": [
+  {
+   "theme": "italia",
+   "stories": [
+    {
+     "date": "2026-12-29T12:00:00+00:00",
+     "title": "Manovra, via libera definitivo dal Senato",
+     "summary": "(Adnkronos) - Prima dell'approvazione del provvedimento, l'aula di palazzo Madama aveva dato l'ok alla fiducia sull'articolo 1 della legge di Bilancio con 112 voti favorevoli, 66 no e nessun astenuto",
+     "source": "Adnkronos",
+     "url": "https://www.adnkronos.com/politica/manovra-oggi-via-libera-definitivo_6ZhVliRH8Dgq8uH15I3qhq",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://www.adnkronos.com/resources/02ac-226c16a2388f-e1d9df548945-1000/format/medium/senato_aula8_fg_ipa.jpeg"
+    }
+   ]
+  },
+  {
+   "theme": "europa",
+   "stories": [
+    {
+     "date": "2026-12-16T12:00:00+00:00",
+     "title": "Ue e India firmano il libero scambio",
+     "summary": "A Bruxelles l’accordo atteso da quasi vent’anni.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "EmDee · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-12-01T12:00:00+00:00",
+     "title": "L’Estonia chiude i valichi con la Russia",
+     "summary": "Chiusi tutti e cinque i passaggi dopo un tentato sabotaggio contro aziende della difesa, attribuito ai servizi russi.",
+     "source": "AP",
+     "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-23T12:00:00+00:00",
+     "title": "La Finlandia abbatte un missile russo",
+     "summary": "Un F/A-18 intercetta un missile da crociera Kh-101 sopra la Finlandia centrale.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-12T12:00:00+00:00",
+     "title": "Belgio, il re accetta le dimissioni di De Wever",
+     "summary": "Fallite le trattative sul bilancio; il premier resta per gli affari correnti.",
+     "source": "AP",
+     "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "mondo",
+   "stories": [
+    {
+     "date": "2026-12-28T12:00:00+00:00",
+     "title": "Gli Stati Uniti attaccano Cuba",
+     "summary": "Colpiti installazioni militari e un cantiere navale nel porto dell’Avana, in quello che il presidente Trump ha definito un attacco di precisione.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "RenaatPeeters · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-12-10T12:00:00+00:00",
+     "title": "Israele, Eisenkot premier al posto di Netanyahu",
+     "summary": "La Knesset approva il nuovo governo con 58 voti contro 50.",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-11T12:00:00+00:00",
+     "title": "Zaporizhzhia, 25 morti su due autobus",
+     "summary": "Raid russi colpiscono due bus nella città ucraina.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/cm782y0v445do",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-17T12:00:00+00:00",
+     "title": "Hormuz, attaccate otto petroliere in un giorno",
+     "summary": "È il numero più alto di navi colpite dall’Iran in 24 ore dall’inizio della guerra.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "economia",
+   "stories": [
+    {
+     "date": "2026-12-22T12:00:00+00:00",
+     "title": "Senegal, dal Fmi un prestito da 2 miliardi",
+     "summary": "Programma triennale contro le difficoltà finanziarie, con una prima erogazione di 365,6 milioni di dollari.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261222-senegal-president-welcomes-2-billion-imf-bailout-loan",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-16T12:00:00+00:00",
+     "title": "Regno Unito, addio al canone tv",
+     "summary": "Dal 2028 un contributo di 150 sterline per tutte le famiglie sostituirà il canone di 180.",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-14T12:00:00+00:00",
+     "title": "In Malawi la prima miniera di terre rare",
+     "summary": "La australiana Lindian Resources apre il sito di Kangankunde.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-24T12:00:00+00:00",
+     "title": "Libia, riapre l’aeroporto internazionale di Tripoli",
+     "summary": "Voli commerciali di nuovo possibili dopo 12 anni.",
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "scienza",
+   "stories": [
+    {
+     "date": "2026-12-22T12:00:00+00:00",
+     "title": "Starship, recuperati entrambi gli stadi",
+     "summary": "Nel volo 16 SpaceX recupera per la prima volta nella stessa missione sia il primo stadio sia la navicella.",
+     "source": "Rai News",
+     "url": "https://www.rainews.it/articoli/2026/12/missione-riuscita-per-flight-16-lanciati-24-starlink-e-nuova-cattura-al-volo-per-il-booster-e558748b-1925-4f6e-a73f-9639543d1675.html",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-12-11T12:00:00+00:00",
+     "title": "Maldive, il primo ciclone diretto in 150 anni",
+     "summary": "Il ciclone Kaani investe gli atolli meridionali: stato di calamità e circa 5.000 evacuati.",
+     "source": "Rai News",
+     "url": "https://www.rainews.it/articoli/2026/12/paura-alle-maldive-il-primo-ciclone-in-150-anni-colpisce-larcipelago-7af20529-ebea-414e-b9a1-b15ea48f7de9.html",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-07T12:00:00+00:00",
+     "title": "Le prime immagini del telescopio Roman",
+     "summary": "La Nasa pubblica le prime osservazioni scientifiche.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-23T12:00:00+00:00",
+     "title": "Ebola, il Kenya è libero dal virus",
+     "summary": "Passati 42 giorni senza nuovi contagi.",
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "cultura",
+   "stories": [
+    {
+     "date": "2026-12-10T12:00:00+00:00",
+     "title": "Game Awards, trionfa GTA VI",
+     "summary": "Otto premi, compreso quello di gioco dell’anno.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-14T12:00:00+00:00",
+     "title": "Le nuove banconote in euro avranno uccelli e fiumi",
+     "summary": "Scelto il disegno: in circolazione tra il 2030 e il 2031.",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-14T12:00:00+00:00",
+     "title": "«Agency» parola dell’anno di Merriam-Webster",
+     "summary": "La scelta del dizionario americano per il 2026.",
+     "source": "AP",
+     "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-10T12:00:00+00:00",
+     "title": "Addio a Ethel Caterham, aveva 117 anni",
+     "summary": "Era la persona più anziana al mondo.",
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/pittsburgh/news/mercer-county-woman-named-oldest-living-person-on-earth/",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "sport",
+   "stories": [
+    {
+     "date": "2026-12-16T12:00:00+00:00",
+     "title": "Coppa Intercontinentale, bis del Psg",
+     "summary": "2-0 in finale ai Mamelodi Sundowns, in Qatar.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-12-18T12:00:00+00:00",
+     "title": "Mls, primo titolo per i Vancouver Whitecaps",
+     "summary": "Battuti 1-0 i New England Revolution.",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  }
+ ]
+}

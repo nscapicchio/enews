@@ -1,0 +1,409 @@
+{
+ "note": "Testi di redazione scritti dalle cronologie di Wikipedia, con link alle testate citate come fonte.",
+ "themes": [
+  {
+   "theme": "italia",
+   "stories": [
+    {
+     "date": "2026-11-14T12:00:00+00:00",
+     "title": "Il Garante privacy multa Meta per 805 milioni",
+     "summary": "L’autorità italiana ha sanzionato Meta: l’app di Facebook su Android accedeva a foto e video degli utenti senza un consenso specifico né informazione.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/cwn83gxemk35o",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1280px-Meta_HQ_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "InvadingInvader · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-11T12:00:00+00:00",
+     "title": "Allarmi bomba: evacuate più di 6.000 scuole",
+     "summary": "Un’ondata di minacce di bombe ha portato all’evacuazione di oltre 6.000 scuole in tutta Italia.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/cwz0k79pr8z2o",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-20T12:00:00+00:00",
+     "title": "Sciopero generale, proteste nelle città",
+     "summary": "Giornata di sciopero generale in Italia, con manifestazioni in diverse città.",
+     "source": "Rai News",
+     "url": "https://www.rainews.it/maratona/2026/11/sciopero-generale-sara-un-venerdi-difficile-stop-a-trasporti-scuola-e-sanita-9326c802-86d1-4e5e-9b05-46d7e34466f4.html",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-26T12:00:00+00:00",
+     "title": "Kuwait, uccisi due tecnici italiani",
+     "summary": "Due tecnici italiani di Rheinmetall sono morti in un attacco con droni in Kuwait, che ha causato altri due feriti. L’Iran è accusato dell’attacco e nega la responsabilità.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/c39w9y5dx4k5o",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-20T12:00:00+00:00",
+     "title": "Schettino torna libero dopo nove anni",
+     "summary": "L’ex comandante della Costa Concordia è uscito dal carcere dopo nove anni.",
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/21/former-costa-concordia-cruise-ship-captain-released-from-prison-on-probation-after-nine-ye",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "europa",
+   "stories": [
+    {
+     "date": "2026-11-29T12:00:00+00:00",
+     "title": "Spagna al voto: primi i popolari di Feijóo",
+     "summary": "Con un’alta affluenza il Partito Popolare ottiene il maggior numero di seggi. Probabile la fine del governo Sánchez; per governare a Feijóo dovrebbe servire l’appoggio di Vox.",
+     "source": "AP",
+     "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c",
+     "lang": "en",
+     "translated": true,
+     "others": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
+      }
+     ],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/1280px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Partido Popular PP · CC0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-11T12:00:00+00:00",
+     "title": "Casa, la Spagna si ferma per lo sciopero generale",
+     "summary": "Milioni di lavoratori in sciopero per chiedere al governo di intervenire sulla crisi abitativa, dopo settimane di proteste.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/11/spains-first-general-strike-in-14-years-begins",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-01T12:00:00+00:00",
+     "title": "Bulgaria, Iotova rieletta presidente",
+     "summary": "Al ballottaggio Iliana Iotova batte l’ex premier ad interim Andrey Gyurov.",
+     "source": "AP",
+     "url": "https://apnews.com/article/bulgaria-president-runoff-yotova-gyrov-radev-russia-cc540e5540a7a268da15aa72c5ec033e",
+     "lang": "en",
+     "translated": true,
+     "others": [
+      {
+       "source": "Deutsche Welle",
+       "url": "https://www.dw.com/en/bulgarians-vote-in-highly-polarized-presidential-runoff-overshadowed-by-ukraine-war/a-79820449"
+      }
+     ],
+     "image": ""
+    },
+    {
+     "date": "2026-11-30T12:00:00+00:00",
+     "title": "Svezia, Kristersson di nuovo premier",
+     "summary": "Il Parlamento rielegge Ulf Kristersson dopo la spaccatura del Partito di Centro e l’astensione dei Democratici Svedesi.",
+     "source": "AP",
+     "url": "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-21T12:00:00+00:00",
+     "title": "Ue e Indonesia firmano l’intesa commerciale",
+     "summary": "Gli accordi su commercio e investimenti azzerano o riducono il 98,5% dei dazi sulle merci europee.",
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/21/european-union-and-indonesia-sign-free-trade-deal-after-decade-of-talks",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "mondo",
+   "stories": [
+    {
+     "date": "2026-11-03T12:00:00+00:00",
+     "title": "Midterm, ai Democratici Camera e Senato",
+     "summary": "Le proiezioni delle testate americane assegnano ai Democratici il controllo di entrambi i rami del Congresso, mettendo fine alla maggioranza repubblicana.",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/03/democrats-senate-republicans-midterms-trump",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-19T12:00:00+00:00",
+     "title": "Shenzhen, primo vertice Trump-Xi-Putin",
+     "summary": "Al summit Apec i tre leader si incontrano per la prima volta insieme e firmano una dichiarazione su guerra nucleare, produzione di petrolio e riforma dell’Onu.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/c623j4ln97x7o",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-05T12:00:00+00:00",
+     "title": "Paraguay, si dimette il presidente Peña",
+     "summary": "Le dimissioni arrivano dopo il crollo di Ueno Bank; la Camera vota all’unanimità l’avvio dell’impeachment.",
+     "source": "AP",
+     "url": "https://apnews.com/article/ueno-bank-collapse-paraguay-banking-crisis-santiago-pena-impeachment-eccea1c9a64808b5cd7e6e1d5542084f",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-29T12:00:00+00:00",
+     "title": "Gaza, via libera alla forza internazionale",
+     "summary": "Il gabinetto di sicurezza israeliano approva un primo dispiegamento, limitato al disarmo di Hamas nonostante il mandato più ampio dell’Onu.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261130-israel-approves-pilot-deployment-of-gaza-stabilisation-force",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-11T12:00:00+00:00",
+     "title": "Ebola in Congo, oltre 11.000 casi",
+     "summary": "I casi confermati superano quota 11.000, con almeno 5.387 morti in 8 delle 26 province.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/11/ebola-cases-in-dr-congo-pass-11000-with-5387-deaths",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "economia",
+   "stories": [
+    {
+     "date": "2026-11-11T12:00:00+00:00",
+     "title": "La Germania crea una riserva strategica di gas",
+     "summary": "Il governo approva il disegno di legge per una scorta di 24 terawattora, circa il 10% della capacità di stoccaggio nazionale.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261111-germany-to-create-strategic-gas-reserve-to-guard-against-emergencies",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/07.08.21.Bundeskanzleramt.jpg/1280px-07.08.21.Bundeskanzleramt.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Martin Künzel, Berlin · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-03T12:00:00+00:00",
+     "title": "Australia, tassi al massimo dal 2008",
+     "summary": "La banca centrale alza il tasso di 0,25 punti al 4,85%, citando l’inflazione e il caro energia legato alla guerra in Iran.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261103-australian-central-bank-lifts-key-interest-rate-to-18-year-high",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-26T12:00:00+00:00",
+     "title": "Lukoil, gli asset esteri a una cordata guidata dagli Usa",
+     "summary": "Un consorzio guidato dalla società americana Eldridge accetta di rilevare giacimenti, raffinerie e oleodotti esteri del gruppo russo.",
+     "source": "AP",
+     "url": "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-19T12:00:00+00:00",
+     "title": "GTA VI, il più grande lancio dell’intrattenimento",
+     "summary": "Il videogioco supera i 2,3 miliardi di dollari di vendite al debutto, oltre 600 milioni più del precedente primato.",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/games/2026/nov/21/a-new-record-for-entertainment-grand-theft-auto-vi-sales-hit-38bn-on-first-day-of-release-developer-says",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "scienza",
+   "stories": [
+    {
+     "date": "2026-11-14T12:00:00+00:00",
+     "title": "SpaceX riprende al volo la Starship",
+     "summary": "Per la prima volta lo stadio superiore di un razzo orbitale viene recuperato al volo dai bracci della torre di lancio, a Starbase in Texas.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026#Novembre",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-18T12:00:00+00:00",
+     "title": "Voyager 1 a un giorno luce dalla Terra",
+     "summary": "La sonda lanciata nel 1977 è l’oggetto costruito dall’uomo arrivato più lontano: un segnale radio impiega 24 ore a raggiungerla.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-29T12:00:00+00:00",
+     "title": "Clima, superata la soglia mensile dei 2 gradi",
+     "summary": "Per la prima volta l’aumento della temperatura media globale di un mese oltrepassa i 2 °C.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026#Novembre",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-21T12:00:00+00:00",
+     "title": "BepiColombo entra in orbita intorno a Mercurio",
+     "summary": "L’Agenzia spaziale europea annuncia l’inserimento in orbita della sonda.",
+     "source": "AP",
+     "url": "https://apnews.com/article/mercury-bepicolombo-space-planet-esa-0c80bbf2039ed4f6ee4a34426b3594a0",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-02T12:00:00+00:00",
+     "title": "Hiv, approvato il primo generico del lenacapavir",
+     "summary": "L’iniezione di prevenzione due volte l’anno dovrebbe costare circa 40 dollari l’anno in 120 Paesi a basso e medio reddito.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261102-us-approves-cheap-generic-of-breakthrough-hiv-shot-for-poorer-countries",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "cultura",
+   "stories": [
+    {
+     "date": "2026-11-09T12:00:00+00:00",
+     "title": "Booker Prize a M. John Harrison",
+     "summary": "Lo scrittore inglese vince con il romanzo post-apocalittico «The End of Everything».",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/09/m-john-harrison-the-end-of-everything-wins-2026-booker-prize",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/M._John_Harrison_-_Virtual_Futures_Salon_-_1h25m15s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "imageCredit": "Virtual Futures · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-03T12:00:00+00:00",
+     "title": "Il premio Cervantes a Cristina Fernández Cubas",
+     "summary": "Riconosciuta l’opera della scrittrice spagnola.",
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/03/cristina-fernandez-cubas-wins-2026-cervantes-prize-for-spanish-literature",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-14T12:00:00+00:00",
+     "title": "Primo Eurovision Asia, vincono le Filippine",
+     "summary": "A Bangkok si impone «Sobra-Sobra» di Carmelle.",
+     "source": "AP",
+     "url": "https://apnews.com/article/thailand-eurovision-asia-2026-carmelle-winner-099ca558c4638949e637d3a8f8061d6d",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-09T12:00:00+00:00",
+     "title": "Oxford restituisce i resti di 39 Naga",
+     "summary": "Il museo Pitt Rivers li consegna a una delegazione del Nagaland dopo sei anni di confronto.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261109-oxford-museum-makes-historic-return-of-naga-human-remains",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "sport",
+   "stories": [
+    {
+     "date": "2026-11-22T12:00:00+00:00",
+     "title": "Márquez, ottavo titolo in MotoGP",
+     "summary": "Con l’ottavo posto in Portogallo lo spagnolo della Ducati eguaglia il primato di Giacomo Agostini nella classe regina.",
+     "source": "AP",
+     "url": "https://apnews.com/article/marc-marquez-motogp-99638bd5dcc6a86106edba209851ad8f",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Marc_Marquez_at_the_2026_Spanish_Grand_Prix_%28cropped%29.jpg/1280px-Marc_Marquez_at_the_2026_Spanish_Grand_Prix_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Denkmit · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-15T12:00:00+00:00",
+     "title": "L’Inghilterra ferma la Spagna dopo 43 partite",
+     "summary": "In Nations League finisce 3-2: si chiude la più lunga serie di imbattibilità di una nazionale.",
+     "source": "AP",
+     "url": "https://apnews.com/article/nations-league-england-spain-kane-france-7e32be3d9b49ad4d7f6ed0b59ca7410c",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-15T12:00:00+00:00",
+     "title": "Finals Wta, primo trionfo di Andreeva",
+     "summary": "La russa batte Elina Svitolina 7-5, 6-3.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261115-andreeva-defeats-svitolina-to-win-wta-finals",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-11-08T12:00:00+00:00",
+     "title": "Messi ancora Scarpa d’oro in Mls",
+     "summary": "Con 26 gol è il primo a vincere il premio per due anni di fila.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/11/8/messi-becomes-first-player-to-win-back-to-back-mls-golden-boot-awards",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": ""
+    }
+   ]
+  }
+ ]
+}

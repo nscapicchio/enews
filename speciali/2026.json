@@ -1,0 +1,570 @@
+{
+ "note": "Il 2026 in dodici capitoli, uno per mese. Testi di redazione scritti dalle cronologie di Wikipedia, con link alle testate citate come fonte.",
+ "cover": "Il 2026 in dodici mesi",
+ "themes": [
+  {
+   "theme": "gennaio",
+   "label": "Gennaio",
+   "stories": [
+    {
+     "date": "2026-01-03T12:00:00+00:00",
+     "title": "Gli Stati Uniti catturano Maduro",
+     "summary": "L’operazione militare ordinata da Trump porta alla cattura del presidente venezuelano.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/01/04/operazioni-stati-uniti-cattura-maduro/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nicol%C3%A1s_Maduro_in_2023_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "imageCredit": "Ricardo Stuckert · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-01-01T12:00:00+00:00",
+     "title": "Crans-Montana, la strage di Capodanno",
+     "summary": "L’incendio nel locale Le Constellation provoca 41 morti e 115 feriti.",
+     "source": "Rai News",
+     "url": "https://www.rainews.it/maratona/2026/01/40-morti-e-100-feriti-in-svizzera-esplosione-in-una-stazione-sciistica-6856c044-31e5-4a09-96d9-3da2a9e55483.html",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-01-09T12:00:00+00:00",
+     "title": "Iran, repressione nel sangue delle proteste",
+     "summary": "La risposta di polizia ed esercito alle manifestazioni causa migliaia di morti e feriti.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/01/16/iran-proteste-fermate-campagna-repressione/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-01-01T12:00:00+00:00",
+     "title": "La Bulgaria entra nell’euro",
+     "summary": "Dal primo gennaio l’euro è la moneta del Paese.",
+     "source": "Sky TG24",
+     "url": "https://tg24.sky.it/economia/2026/01/01/bulgaria-adotta-euro-2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "febbraio",
+   "label": "Febbraio",
+   "stories": [
+    {
+     "date": "2026-02-06T12:00:00+00:00",
+     "title": "Milano Cortina, l’Italia da record",
+     "summary": "Ai Giochi invernali (6-22 febbraio) gli azzurri conquistano 30 medaglie, 10 d’oro: mai così tante.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2026_Winter_Olympics_logo.svg/1280px-2026_Winter_Olympics_logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Fondazione Milano-Cortina 2026 (FMC26 (Milano-Cortina 2026)) · Public domain · Wikimedia Commons"
+    },
+    {
+     "date": "2026-02-28T12:00:00+00:00",
+     "title": "Attacco di Israele e Usa all’Iran",
+     "summary": "I raid uccidono molti alti funzionari, tra cui la Guida suprema Ali Khamenei. È l’inizio della guerra d’Iran.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-02-28T12:00:00+00:00",
+     "title": "Sanremo, vince Sal Da Vinci",
+     "summary": "Con «Per sempre sì» si aggiudica la 76ª edizione del Festival.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sanremo_Music_Festival_2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-02-17T12:00:00+00:00",
+     "title": "Perù, il Congresso rimuove il presidente Jerí",
+     "summary": "La decisione dopo una serie di scandali e la crisi politica.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/02/17/jose-jeri-presidente-peru-rimosso/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "marzo",
+   "label": "Marzo",
+   "stories": [
+    {
+     "date": "2026-03-23T12:00:00+00:00",
+     "title": "Giustizia, il referendum boccia la riforma",
+     "summary": "Il No prevale con il 53,2% sulla riforma Nordio: un colpo per il governo Meloni.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Italian_constitutional_referendum",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-03-02T12:00:00+00:00",
+     "title": "L’Iran blocca lo Stretto di Hormuz",
+     "summary": "Da lì passa circa il 20% del greggio mondiale: i prezzi di petrolio e gas salgono subito.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "aprile",
+   "label": "Aprile",
+   "stories": [
+    {
+     "date": "2026-04-01T12:00:00+00:00",
+     "title": "Artemis II, l’uomo torna verso la Luna",
+     "summary": "È il primo equipaggio oltre l’orbita bassa terrestre dai tempi di Apollo 17, nel 1972.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/04/07/sorvolo-luna-artemis-2/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Artemis_II_patch.svg/1280px-Artemis_II_patch.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "National Aeronautics and Space Administration · Public domain · Wikimedia Commons"
+    },
+    {
+     "date": "2026-04-12T12:00:00+00:00",
+     "title": "Ungheria, Magyar batte Orbán",
+     "summary": "Il partito di Péter Magyar vince largamente le elezioni parlamentari.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-04-06T12:00:00+00:00",
+     "title": "Hantavirus sulla nave Hondius",
+     "summary": "A bordo della nave olandese si diffonde un’epidemia, seguita con attenzione dall’Oms.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/05/07/hantavirus-virus-andes-hondius/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-04-25T12:00:00+00:00",
+     "title": "Mali, offensiva congiunta dei ribelli",
+     "summary": "I gruppi armati lanciano una serie di attacchi coordinati.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/04/26/mali-attacco-combattimenti/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "maggio",
+   "label": "Maggio",
+   "stories": [
+    {
+     "date": "2026-05-15T12:00:00+00:00",
+     "title": "Leone XIV, l’enciclica sull’intelligenza artificiale",
+     "summary": "Il Papa firma «Magnifica Humanitas», la sua prima enciclica.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/05/25/enciclica-leone-xiv-intelligenza-artificiale/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Leo_XIV_%2813_October_2025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "imageCredit": "Ricardo Stuckert · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-05-01T12:00:00+00:00",
+     "title": "Gli Emirati lasciano l’Opec",
+     "summary": "Si chiudono quasi sessant’anni di partecipazione al cartello del petrolio.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/04/29/crisi-opec-emirati/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-05-15T12:00:00+00:00",
+     "title": "Trump a Pechino",
+     "summary": "È la prima visita di un presidente americano in Cina da nove anni.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-05-17T12:00:00+00:00",
+     "title": "Ebola, è emergenza internazionale",
+     "summary": "L’Oms dichiara l’emergenza per l’epidemia tra Congo e Uganda.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "giugno",
+   "label": "Giugno",
+   "stories": [
+    {
+     "date": "2026-06-24T12:00:00+00:00",
+     "title": "Venezuela, due forti terremoti",
+     "summary": "Scosse di magnitudo 7,2 e 7,5 colpiscono lo Stato di Yaracuy con danni gravissimi.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/06/25/foto-terremoti-venezuela-2026/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-06-17T12:00:00+00:00",
+     "title": "Usa-Iran, il memorandum di Islamabad",
+     "summary": "L’intesa punta a estendere il cessate il fuoco per 60 giorni.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "luglio",
+   "label": "Luglio",
+   "stories": [
+    {
+     "date": "2026-07-19T12:00:00+00:00",
+     "title": "Mondiali, la Spagna sul tetto del mondo",
+     "summary": "Argentina battuta 1-0 ai supplementari nella prima Coppa a 48 squadre, giocata in Usa, Messico e Canada.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-07-08T12:00:00+00:00",
+     "title": "Iran, riprende la guerra",
+     "summary": "Trump dichiara nullo il memorandum di Islamabad e ricominciano le ostilità.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-07-28T12:00:00+00:00",
+     "title": "Giappone, terremoto di magnitudo 6,8",
+     "summary": "Colpite le prefetture di Kumamoto, Fukuoka e Ōita: 34 morti.",
+     "source": "Il Post",
+     "url": "https://www.ilpost.it/2026/07/29/giappone-ricerche-soccorsi-persone-terremoto/",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-07-19T12:00:00+00:00",
+     "title": "Ue, vietato distruggere i vestiti invenduti",
+     "summary": "Entra in vigore il regolamento contro lo spreco dei prodotti non venduti.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "agosto",
+   "label": "Agosto",
+   "stories": [
+    {
+     "date": "2026-08-26T12:00:00+00:00",
+     "title": "Himalaya, l’alluvione dal ghiacciaio",
+     "summary": "Il collasso di un ghiacciaio devasta un’area di 200 chilometri tra Cina e Nepal.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-08-10T12:00:00+00:00",
+     "title": "Colombia, terremoto nel Chocó",
+     "summary": "La scossa di magnitudo 7,4 causa alcune centinaia di vittime.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-08-15T12:00:00+00:00",
+     "title": "Indonesia, sisma a Flores",
+     "summary": "Magnitudo 7,7, decine di vittime.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-08-07T12:00:00+00:00",
+     "title": "Difesa comune tra Riad, Ankara e Islamabad",
+     "summary": "Alla Mecca Arabia Saudita, Turchia e Pakistan firmano l’accordo.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "settembre",
+   "label": "Settembre",
+   "stories": [
+    {
+     "date": "2026-09-18T12:00:00+00:00",
+     "title": "Groenlandia, intesa tra Danimarca e Usa",
+     "summary": "Più presenza militare americana, con il riconoscimento della sovranità danese e dell’autodeterminazione groenlandese.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Nuuk.svg/1280px-Flag_of_Nuuk.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "SaluteVII and Jack Ryan Morris · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-09-03T12:00:00+00:00",
+     "title": "Yemen, riprende la guerra civile",
+     "summary": "L’offensiva degli Houthi mette fine al cessate il fuoco; il 10 prendono Mokha e lo stretto di Bab el-Mandeb.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-09-23T12:00:00+00:00",
+     "title": "Marocco, la prima donna premier",
+     "summary": "Fatima Ezzahra El Mansouri vince le elezioni e guiderà il governo.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-09-08T12:00:00+00:00",
+     "title": "Insediamenti, 12 Paesi annunciano restrizioni",
+     "summary": "Tra loro Canada, Francia e Regno Unito, sulle merci provenienti dagli insediamenti israeliani.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "ottobre",
+   "label": "Ottobre",
+   "stories": [
+    {
+     "date": "2026-10-26T12:00:00+00:00",
+     "title": "Brasile, Lula resta presidente",
+     "summary": "Al ballottaggio batte Flávio Bolsonaro con il 51,8%.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg/1280px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Ricardo Stuckert/PR · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-10-16T12:00:00+00:00",
+     "title": "Europa in piazza",
+     "summary": "Proteste contro carovita, spese militari, tagli a sanità e scuola, in alcuni casi con gravi disordini.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    },
+    {
+     "date": "2026-10-05T12:00:00+00:00",
+     "title": "Russia, allarme peste",
+     "summary": "Confermata la morte di una donna dopo un incidente in un laboratorio.",
+     "source": "Sky TG24",
+     "url": "https://tg24.sky.it/mondo/2026/10/05/russia-peste-siberia-casa-bianca",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": ""
+    }
+   ]
+  },
+  {
+   "theme": "novembre",
+   "label": "Novembre",
+   "stories": [
+    {
+     "date": "2026-11-03T12:00:00+00:00",
+     "title": "Midterm, ai Democratici Camera e Senato",
+     "summary": "Le proiezioni delle testate americane assegnano ai Democratici il controllo di entrambi i rami del Congresso, mettendo fine alla maggioranza repubblicana.",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/03/democrats-senate-republicans-midterms-trump",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-29T12:00:00+00:00",
+     "title": "Spagna al voto: primi i popolari di Feijóo",
+     "summary": "Con un’alta affluenza il Partito Popolare ottiene il maggior numero di seggi. Probabile la fine del governo Sánchez; per governare a Feijóo dovrebbe servire l’appoggio di Vox.",
+     "source": "AP",
+     "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c",
+     "lang": "en",
+     "translated": true,
+     "others": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
+      }
+     ],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/1280px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Partido Popular PP · CC0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-14T12:00:00+00:00",
+     "title": "SpaceX riprende al volo la Starship",
+     "summary": "Per la prima volta lo stadio superiore di un razzo orbitale viene recuperato al volo dai bracci della torre di lancio, a Starbase in Texas.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026#Novembre",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-11-14T12:00:00+00:00",
+     "title": "Il Garante privacy multa Meta per 805 milioni",
+     "summary": "L’autorità italiana ha sanzionato Meta: l’app di Facebook su Android accedeva a foto e video degli utenti senza un consenso specifico né informazione.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/cwn83gxemk35o",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1280px-Meta_HQ_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "InvadingInvader · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "theme": "dicembre",
+   "label": "Dicembre",
+   "stories": [
+    {
+     "date": "2026-12-28T12:00:00+00:00",
+     "title": "Gli Stati Uniti attaccano Cuba",
+     "summary": "Colpiti installazioni militari e un cantiere navale nel porto dell’Avana, in quello che il presidente Trump ha definito un attacco di precisione.",
+     "source": "Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/2026",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "RenaatPeeters · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-12-16T12:00:00+00:00",
+     "title": "Ue e India firmano il libero scambio",
+     "summary": "A Bruxelles l’accordo atteso da quasi vent’anni.",
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals",
+     "lang": "en",
+     "translated": true,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "EmDee · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-12-22T12:00:00+00:00",
+     "title": "Starship, recuperati entrambi gli stadi",
+     "summary": "Nel volo 16 SpaceX recupera per la prima volta nella stessa missione sia il primo stadio sia la navicella.",
+     "source": "Rai News",
+     "url": "https://www.rainews.it/articoli/2026/12/missione-riuscita-per-flight-16-lanciati-24-starlink-e-nuova-cattura-al-volo-per-il-booster-e558748b-1925-4f6e-a73f-9639543d1675.html",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/1280px-SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "imageCredit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "date": "2026-12-29T12:00:00+00:00",
+     "title": "Manovra, via libera definitivo dal Senato",
+     "summary": "(Adnkronos) - Prima dell'approvazione del provvedimento, l'aula di palazzo Madama aveva dato l'ok alla fiducia sull'articolo 1 della legge di Bilancio con 112 voti favorevoli, 66 no e nessun astenuto",
+     "source": "Adnkronos",
+     "url": "https://www.adnkronos.com/politica/manovra-oggi-via-libera-definitivo_6ZhVliRH8Dgq8uH15I3qhq",
+     "lang": "it",
+     "translated": false,
+     "others": [],
+     "image": "https://www.adnkronos.com/resources/02ac-226c16a2388f-e1d9df548945-1000/format/medium/senato_aula8_fg_ipa.jpeg"
+    }
+   ]
+  }
+ ],
+ "coverTheme": "aprile"
+}

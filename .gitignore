@@ -1,0 +1,11 @@
+site/data.json
+site/strategia.json
+site/magazine/
+archivio/
+*.pdf
+Logo_Eway*.jpg
+logo-icon.svg
+.cache/
+__pycache__/
+.DS_Store
+.claude/

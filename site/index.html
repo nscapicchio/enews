@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>eNews · notizie di famiglia</title>
+<meta name="description" content="Le notizie da Italia, Europa e mondo, con le fonti sempre citate.">
+<link rel="icon" href="e.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="dateline"><span id="today"></span><span id="updated"></span></p>
+    <h1 aria-label="eNews"><img src="e.svg" alt="">News</h1>
+    <p class="motto">Italia, Europa e mondo</p>
+  </div>
+</header>
+
+<nav class="bar">
+  <div class="wrap">
+    <div id="tabs" role="tablist"></div>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Cerca…" aria-label="Cerca nelle notizie">
+      <a class="maglink" href="strategia.html">Strategia</a>
+      <a class="maglink" href="magazine.html">Magazine</a>
+      <button id="share" type="button">Condividi</button>
+    </div>
+  </div>
+</nav>
+
+<div id="meteo" class="meteo wrap" aria-label="Meteo"></div>
+
+<div class="ticker"><div class="wrap"><strong>Ultim’ora</strong><a id="ticker" href="#"></a></div></div>
+
+<main class="wrap">
+  <div id="sources" class="chips" aria-label="Filtra per fonte"></div>
+  <button id="fresh" type="button" hidden>Ci sono notizie nuove: mostra</button>
+  <p id="status" role="status">Carico le notizie…</p>
+  <section id="hero"></section>
+  <section id="grid" class="grid"></section>
+  <button id="more" type="button" hidden>Mostra altre notizie</button>
+</main>
+
+<footer class="wrap">
+  <p>Titoli, sommari, foto e video appartengono alle rispettive testate, citate accanto a ogni notizia: per leggere l’articolo completo si va sul loro sito. Pagina personale, senza pubblicità né tracciamento, non affiliata alle fonti. Il meteo usa la posizione solo se la concedi: la riceve, arrotondata, Open-Meteo e, per il nome del luogo, BigDataCloud.</p>
+  <p id="failed"></p>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-title"></dialog>
+<script src="app.js"></script>
+<script src="meteo.js"></script>
+</body>
+</html>

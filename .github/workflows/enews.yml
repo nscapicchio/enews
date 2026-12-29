@@ -1,0 +1,45 @@
+name: Aggiorna eNews
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # Archivio del mese e traduzioni già fatte stanno nel ramo "dati"
+      - name: Recupera i dati
+        run: |
+          if git fetch --depth=1 origin dati; then
+            git restore --source=FETCH_HEAD --worktree -- archivio .cache
+          fi
+      - run: python3 build.py
+      - name: Salva i dati
+        run: |
+          tmp=$(mktemp -d)
+          cp -r archivio .cache "$tmp"
+          cd "$tmp"
+          git init -q -b dati
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -Af archivio .cache
+          git commit -qm "Dati aggiornati"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" dati
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
